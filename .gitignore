@@ -4,6 +4,18 @@
 #
 /[Ll]ibrary/
 /[Tt]emp/
+
+# Ignore common 3D & texture file types
+*.fbx
+*.obj
+*.blend
+*.dae
+*.3ds
+*.max
+*.ma
+*.mb
+*.psd
+*.tga
 /[Oo]bj/
 /[Bb]uild/
 /[Bb]uilds/
@@ -70,3 +82,138 @@ crashlytics-build.properties
 # Temporary auto-generated Android Assets
 /[Aa]ssets/[Ss]treamingAssets/aa.meta
 /[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# Animations & Controllers
+*.anim
+*.controller
+*.overrideController
+*.mask
+
+# Audio files
+*.wav
+*.mp3
+*.ogg
+*.aif
+*.aiff
+*.flac
+
+# Image & Texture files
+*.png
+*.jpg
+*.jpeg
+*.tga
+*.psd
+*.tif
+*.tiff
+*.bmp
+*.gif
+*.exr
+*.hdr
+
+# Ignore .meta files for excluded assets
+*.wav.meta
+*.mp3.meta
+*.ogg.meta
+*.aif.meta
+*.aiff.meta
+*.flac.meta
+
+*.fbx.meta
+*.obj.meta
+*.blend.meta
+
+*.anim.meta
+*.controller.meta
+*.overrideController.meta
+*.mask.meta
+*.png.meta
+*.jpg.meta
+*.jpeg.meta
+*.tga.meta
+*.psd.meta
+
+# Prefabs & Meta
+*.prefab
+*.prefab.meta
+
+# Animation Meta (including controllers & masks)
+*.anim.meta
+*.controller.meta
+*.overrideController.meta
+*.mask.meta
+
+# Lighting Data & Meta (Baked lightmaps, reflection probes, lighting settings)
+*.lighting
+*.lighting.meta
+*LightingData.asset
+*LightingData.asset.meta
+Lightmap-*.exr
+Lightmap-*.exr.meta
+Lightmap-*.png
+Lightmap-*.png.meta
+ReflectionProbe-*.exr
+ReflectionProbe-*.exr.meta
+
+# Materials & Meta
+*.mat
+*.mat.meta
+*.physicMaterial
+*.physicMaterial.meta
+*.physicsMaterial2D
+*.physicsMaterial2D.meta
+
+# Fonts & Meta
+*.ttf
+*.ttf.meta
+*.otf
+*.otf.meta
+*.fon
+*.fon.meta
+*.fnt
+*.fnt.meta
+
+# TextMeshPro Font Assets & Meta
+*SDF.asset
+*SDF.asset.meta
+
+# Remaining 3D Model formats & Meta (case-insensitive via brackets)
+*.[Ff][Bb][Xx]
+*.[Ff][Bb][Xx].meta
+*.[Oo][Bb][Jj]
+*.[Oo][Bb][Jj].meta
+*.glb
+*.glb.meta
+*.gltf
+*.gltf.meta
+*.dae
+*.dae.meta
+*.3ds
+*.3ds.meta
+*.dxf
+*.dxf.meta
+*.blend
+*.blend.meta
+*.blend1
+*.blend1.meta
+
+# Ignore a folder and everything inside it
+Assets/Polytope Studio/
+Assets/Polytope Studio.meta
+Assets/RPGMonsterBuddiesPBRPA/
+Assets/RPGMonsterBuddiesPBRPA.meta
+Assets/SampleSceneAssets/
+Assets/SampleSceneAssets.meta
+Assets/Stylized Wood Textures/
+Assets/Stylized Wood Textures.meta
+Assets/StylizedMagicPotion/
+Assets/StylizedMagicPotion.meta
+Assets/Terrain/
+Assets/Terrain.meta
+Assets/TerrainSampleAssets/
+Assets/TerrainSampleAssets.meta
+Assets/TextMesh Pro/
+Assets/TextMesh Pro.meta
+
+Assets/Tom's Terrain Tools/
+Assets/Tom's Terrain Tools.meta
+

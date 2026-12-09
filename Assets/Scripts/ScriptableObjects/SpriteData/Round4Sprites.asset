@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b59020c132fc61646bb9d9affaeb7c61, type: 3}
+  m_Name: Round4Sprites
+  m_EditorClassIdentifier: 
+  _sprites:
+  - {fileID: -794132836, guid: 20da4cab30449ca40ab5516ac89f3f93, type: 3}
+  - {fileID: -1450038780, guid: 20da4cab30449ca40ab5516ac89f3f93, type: 3}
+  - {fileID: 1727942038, guid: 20da4cab30449ca40ab5516ac89f3f93, type: 3}
+  - {fileID: -742415682, guid: 20da4cab30449ca40ab5516ac89f3f93, type: 3}
+  - {fileID: 46853959, guid: 20da4cab30449ca40ab5516ac89f3f93, type: 3}
+  - {fileID: -1597387705, guid: 20da4cab30449ca40ab5516ac89f3f93, type: 3}
+  - {fileID: -57102945, guid: 20da4cab30449ca40ab5516ac89f3f93, type: 3}
+  - {fileID: -1159543328, guid: 20da4cab30449ca40ab5516ac89f3f93, type: 3}
+  - {fileID: 1287753078, guid: 20da4cab30449ca40ab5516ac89f3f93, type: 3}
+  - {fileID: -923061042, guid: 20da4cab30449ca40ab5516ac89f3f93, type: 3}
+  - {fileID: -837436814, guid: 20da4cab30449ca40ab5516ac89f3f93, type: 3}
+  - {fileID: -861556605, guid: 20da4cab30449ca40ab5516ac89f3f93, type: 3}
+  - {fileID: 17498345, guid: 20da4cab30449ca40ab5516ac89f3f93, type: 3}
+  - {fileID: 745455126, guid: 20da4cab30449ca40ab5516ac89f3f93, type: 3}
+  - {fileID: -1195337594, guid: 20da4cab30449ca40ab5516ac89f3f93, type: 3}
+  - {fileID: -504416616, guid: 20da4cab30449ca40ab5516ac89f3f93, type: 3}
+  - {fileID: -546032246, guid: 20da4cab30449ca40ab5516ac89f3f93, type: 3}
+  - {fileID: 565114066, guid: 20da4cab30449ca40ab5516ac89f3f93, type: 3}
+  - {fileID: -337803872, guid: 20da4cab30449ca40ab5516ac89f3f93, type: 3}
+  - {fileID: 687247005, guid: 20da4cab30449ca40ab5516ac89f3f93, type: 3}

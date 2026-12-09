@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b59020c132fc61646bb9d9affaeb7c61, type: 3}
+  m_Name: Round5Sprites
+  m_EditorClassIdentifier: 
+  _sprites:
+  - {fileID: -210855500, guid: 7c11fd89d81b82543b24d8e10f9bb0d3, type: 3}
+  - {fileID: -870143866, guid: 7c11fd89d81b82543b24d8e10f9bb0d3, type: 3}
+  - {fileID: 822662023, guid: 7c11fd89d81b82543b24d8e10f9bb0d3, type: 3}
+  - {fileID: -1237578372, guid: 7c11fd89d81b82543b24d8e10f9bb0d3, type: 3}
+  - {fileID: 966737148, guid: 7c11fd89d81b82543b24d8e10f9bb0d3, type: 3}
+  - {fileID: -1016307287, guid: 7c11fd89d81b82543b24d8e10f9bb0d3, type: 3}
+  - {fileID: -539029645, guid: 7c11fd89d81b82543b24d8e10f9bb0d3, type: 3}
+  - {fileID: 287525557, guid: 7c11fd89d81b82543b24d8e10f9bb0d3, type: 3}
+  - {fileID: 2051255218, guid: 7c11fd89d81b82543b24d8e10f9bb0d3, type: 3}
+  - {fileID: -1729537893, guid: 7c11fd89d81b82543b24d8e10f9bb0d3, type: 3}
+  - {fileID: 353778571, guid: 7c11fd89d81b82543b24d8e10f9bb0d3, type: 3}
+  - {fileID: -1341507658, guid: 7c11fd89d81b82543b24d8e10f9bb0d3, type: 3}
+  - {fileID: 1711865901, guid: 7c11fd89d81b82543b24d8e10f9bb0d3, type: 3}
+  - {fileID: -1836141462, guid: 7c11fd89d81b82543b24d8e10f9bb0d3, type: 3}
+  - {fileID: 1341233151, guid: 7c11fd89d81b82543b24d8e10f9bb0d3, type: 3}
+  - {fileID: 1411749617, guid: 7c11fd89d81b82543b24d8e10f9bb0d3, type: 3}
+  - {fileID: 1524946411, guid: 7c11fd89d81b82543b24d8e10f9bb0d3, type: 3}
+  - {fileID: -1300984298, guid: 7c11fd89d81b82543b24d8e10f9bb0d3, type: 3}
+  - {fileID: 1557004612, guid: 7c11fd89d81b82543b24d8e10f9bb0d3, type: 3}
+  - {fileID: -535433792, guid: 7c11fd89d81b82543b24d8e10f9bb0d3, type: 3}
+  - {fileID: 724092091, guid: 7c11fd89d81b82543b24d8e10f9bb0d3, type: 3}
+  - {fileID: 1160794749, guid: 7c11fd89d81b82543b24d8e10f9bb0d3, type: 3}
+  - {fileID: -1589984845, guid: 7c11fd89d81b82543b24d8e10f9bb0d3, type: 3}
+  - {fileID: -2108684505, guid: 7c11fd89d81b82543b24d8e10f9bb0d3, type: 3}

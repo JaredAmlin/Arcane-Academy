@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91eaf2b8e636f1647b9f10d43ca74a63, type: 3}
+  m_Name: Round 1 Data Hard
+  m_EditorClassIdentifier: 
+  settings:
+  - operatorSymbol: +
+    minValue: 10
+    maxValue: 20
+  - operatorSymbol: '-'
+    minValue: 3
+    maxValue: 19
+  - operatorSymbol: x
+    minValue: 3
+    maxValue: 7

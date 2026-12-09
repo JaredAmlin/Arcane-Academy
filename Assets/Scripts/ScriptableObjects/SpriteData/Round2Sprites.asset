@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b59020c132fc61646bb9d9affaeb7c61, type: 3}
+  m_Name: Round2Sprites
+  m_EditorClassIdentifier: 
+  _sprites:
+  - {fileID: -599775179, guid: 38962b0411519b74fb5c9d90abdd23c3, type: 3}
+  - {fileID: 1963846013, guid: 38962b0411519b74fb5c9d90abdd23c3, type: 3}
+  - {fileID: -1805652022, guid: 38962b0411519b74fb5c9d90abdd23c3, type: 3}
+  - {fileID: 1357003997, guid: 38962b0411519b74fb5c9d90abdd23c3, type: 3}
+  - {fileID: 2136032737, guid: 38962b0411519b74fb5c9d90abdd23c3, type: 3}
+  - {fileID: -581923486, guid: 38962b0411519b74fb5c9d90abdd23c3, type: 3}
+  - {fileID: 1408435375, guid: 38962b0411519b74fb5c9d90abdd23c3, type: 3}
+  - {fileID: 1180584196, guid: 38962b0411519b74fb5c9d90abdd23c3, type: 3}
+  - {fileID: -1722089031, guid: 38962b0411519b74fb5c9d90abdd23c3, type: 3}
+  - {fileID: -1968796883, guid: 38962b0411519b74fb5c9d90abdd23c3, type: 3}
+  - {fileID: -1161592634, guid: 38962b0411519b74fb5c9d90abdd23c3, type: 3}
+  - {fileID: -40134835, guid: 38962b0411519b74fb5c9d90abdd23c3, type: 3}

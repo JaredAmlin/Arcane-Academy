@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca08193e8f1f0f24f81e96c7db4f85cd, type: 3}
+  m_Name: Tile_04
+  m_EditorClassIdentifier: 
+  _id: 4
+  _tileName: Mushroom
+  _tileImage: {fileID: 21300000, guid: 986e542bd06759b4d8a2d7ef5e4d5c01, type: 3}
+  _ingredientObj: {fileID: 6232298631244298255, guid: 3ba60adf2430bd24c896b24044657df4,
+    type: 3}
